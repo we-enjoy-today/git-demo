@@ -9,9 +9,12 @@ on:
     types: [opened, synchronize]
 
 permissions:
-  contents: read
+  contents: write
   issues: write
   pull-requests: write
+  actions: read
+  checks: write
+  statuses: write
 
 jobs:
   claude_assistant:
